@@ -1,0 +1,6 @@
+{
+  "name": "KI Chatbot",
+  "description": "An AI-powered conversational chatbot task assistant with dynamic liquid glass styles, multi-language speech support, and highly responsive interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
